@@ -1,0 +1,1 @@
+﻿{"name":"stocksense-ai","version":"1.0.0","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","preview":"vite preview"},"dependencies":{"@tailwindcss/vite":"*","@types/papaparse":"*","@types/react":"*","@types/react-dom":"*","lucide-react":"*","papaparse":"*","react":"*","react-dom":"*","recharts":"*","tailwindcss":"*","typescript":"*","vite":"*"}}
